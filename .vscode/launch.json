@@ -1,0 +1,8 @@
+{
+    "name": "Debug C++",
+    "type": "cppdbg",
+    "request": "launch",
+    "program": "${fileDirname}/${fileBasenameNoExtension}.exe",
+    "miDebuggerPath": "D:\\mingw64\\bin\\gdb.exe",
+    "preLaunchTask": "C++ Compile"
+  }
